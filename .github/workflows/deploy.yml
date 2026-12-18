@@ -67,17 +67,39 @@ jobs:
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Select build
+        id: site
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          # Only the homepage is independent of the legacy Jekyll site.
+          if [[ "$GITHUB_EVENT_NAME" == push ]] && git diff --quiet "$BEFORE" HEAD -- . ':(exclude)index.html' ':(exclude)assets/profile' ':(exclude).github/workflows/deploy.yml'; then
+            echo "static=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Stage academic homepage
+        if: steps.site.outputs.static == 'true'
+        run: |
+          mkdir -p _site/assets
+          cp index.html _site/
+          cp -R assets/profile _site/assets/
+          node --check _site/assets/profile/words.js
+          node --check _site/assets/profile/sea.js
       - name: Setup Ruby 💎
+        if: steps.site.outputs.static != 'true'
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3"
           bundler-cache: true
       - name: Setup Python 🐍
+        if: steps.site.outputs.static != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.13"
           cache: "pip" # caching pip dependencies
       - name: Update _config.yml ⚙️
+        if: steps.site.outputs.static != 'true'
         uses: fjogeleit/yaml-update-action@main
         with:
           commitChange: false
@@ -85,11 +107,13 @@ jobs:
           propertyPath: "giscus.repo"
           value: ${{ github.repository }}
       - name: Install and Build 🔧
+        if: steps.site.outputs.static != 'true'
         run: |
           pip3 install --upgrade nbconvert
           export JEKYLL_ENV=production
           bundle exec jekyll build
       - name: Purge unused CSS 🧹
+        if: steps.site.outputs.static != 'true'
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
@@ -98,3 +122,4 @@ jobs:
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           folder: _site
+          clean: ${{ steps.site.outputs.static != 'true' }}
