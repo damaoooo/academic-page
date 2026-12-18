@@ -10,7 +10,24 @@ function pref(k, v) {
     return localStorage.getItem("li-academic-" + k);
   } catch {}
 }
-let lang = pref("lang") || "en",
+function browserLanguage() {
+  try {
+    const locale = new Intl.Locale(navigator.language || navigator.languages?.[0] || "en");
+    if (locale.language === "ja") return "ja";
+    if (locale.language === "zh") {
+      // An explicit script takes precedence over the regional default.
+      const traditional = locale.script ? locale.script === "Hant" : ["TW", "HK", "MO"].includes(locale.region);
+      return traditional ? "zh-Hant" : "zh-Hans";
+    }
+  } catch {
+    // Invalid or unavailable locale.
+  }
+  return "en";
+}
+
+const savedLanguage = pref("lang");
+let manualLanguage = Array.from(langs).some(button => button.lang === savedLanguage);
+let lang = manualLanguage ? savedLanguage : browserLanguage(),
   dark = pref("mode") ? pref("mode") === "night" : system.matches;
 function render() {
   root.lang = lang;
@@ -28,11 +45,18 @@ function render() {
 langs.forEach(
   (b) =>
     (b.onclick = () => {
+      manualLanguage = true;
       lang = b.lang;
       pref("lang", lang);
       render();
     })
 );
+window.addEventListener("languagechange", () => {
+  if (!manualLanguage) {
+    lang = browserLanguage();
+    render();
+  }
+});
 theme.onclick = () => {
   dark = !dark;
   pref("mode", dark ? "night" : "day");
