@@ -1,0 +1,10 @@
+<svg class="sketch" aria-hidden="true" viewBox="0 0 100 100">
+      <path d="M16 29l34-16 32 19-12 45-38 8-16-56 37 24 29-21M50 13l3 40-21 32M53 53l17 24" />
+      <g fill="var(--paper)">
+        <circle cx="16" cy="29" r="5" />
+        <circle cx="50" cy="13" r="5" />
+        <circle cx="82" cy="32" r="5" />
+        <circle cx="70" cy="77" r="5" />
+        <circle cx="32" cy="85" r="5" />
+      </g>
+      <circle class="coral" cx="53" cy="53" r="8" /></svg>

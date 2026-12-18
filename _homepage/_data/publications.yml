@@ -1,0 +1,23 @@
+- id: codaspy
+  key: zhou2026reality
+  summary:
+    en: We studied 2,414 open-source repositories. Analyzing function calls filtered out 61.9% of the false alarms in our study.
+    zh-Hans: 我们研究了 2,414 个开源仓库。通过分析函数调用，过滤掉了研究样本中 61.9% 的误报。
+    zh-Hant: 我們研究了 2,414 個開源儲存庫。透過分析函式呼叫，過濾掉了研究樣本中 61.9% 的誤報。
+    ja: オープンソースのリポジトリ 2,414 件を調査し、関数呼び出しの解析で誤検知の 61.9% を除外しました。
+
+- id: regraph
+  key: zhou2025regraph
+  summary:
+    en: ReGraph compares binary functions across processor architectures and compiler optimization levels.
+    zh-Hans: ReGraph 用于比较不同处理器架构和编译优化级别下的二进制函数。
+    zh-Hant: ReGraph 用於比較不同處理器架構和編譯最佳化層級下的二進位函式。
+    ja: ReGraph はアーキテクチャや最適化レベルをまたいでバイナリ関数を比較します。
+
+- id: grapheye
+  key: zhou2021grapheye
+  summary:
+    en: GraphEye uses a graph attention network to identify vulnerable functions.
+    zh-Hans: GraphEye 使用图注意力网络识别易受攻击的函数。
+    zh-Hant: GraphEye 使用圖注意力網路識別易受攻擊的函式。
+    ja: GraphEye はグラフ注意ネットワークで脆弱な関数を識別します。

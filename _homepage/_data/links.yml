@@ -1,0 +1,20 @@
+directory:
+  - label: Blog
+    url: https://blog.damaoooo.com/
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=-Nq0tW0AAAAJ&hl=en
+  - label: GitHub
+    url: https://github.com/damaoooo
+  - label: ORCID
+    url: https://orcid.org/0009-0007-1222-6815
+  - label: SENTRY
+    url: https://sentry.kaust.edu.sa/
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/li-zhou-7bb905230/
+  - label: X
+    url: https://x.com/dama0o0o
+buttons:
+  - SENTRY
+  - ORCID
+  - GitHub
+  - Blog

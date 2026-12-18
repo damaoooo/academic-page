@@ -1,0 +1,9 @@
+<svg aria-hidden="true" viewBox="0 0 160 120">
+        <ellipse cx="80" cy="64" rx="60" ry="42" class="wash" />
+        <path class="white" d="M26 68h101c-5 47-93 47-101 0Z" />
+        <path d="M20 68h110M27 73Q1 56 23 56l14 12M121 68l20-17q9-3 10 6l-26 20M52 102h51" />
+        <path class="red" d="M50 80q12 11 35 11M39 48q-7-6 1-13t1-12m14 18q-6-6 2-12" />
+        <path class="hot" d="M104 33Q96 61 59 54q19-5 30-24 10-10 15 3Z" />
+        <path d="M97 27q3-12 12-11m-16 11 5 6 7-3" />
+        <path class="red" d="M116 44v10m-5-5h10M69 14v8m-4-4h8" />
+      </svg>

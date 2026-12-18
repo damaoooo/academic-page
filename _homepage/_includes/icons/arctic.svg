@@ -1,0 +1,7 @@
+<svg aria-hidden="true" viewBox="0 0 160 120">
+        <ellipse cx="80" cy="64" rx="60" ry="42" class="wash" />
+        <circle class="pink" cx="99" cy="40" r="21" />
+        <path class="white" d="M8 83 47 27l19 32 13-13 15 14 13-7 44 30Z" />
+        <path d="m30 52 16-8 7 9 6-6M54 74l12-15m-39 31h45m14 9h31m-65 8h23m53-13h8" />
+        <path class="red" d="M47 28V10l17 5-17 6m75 11V20m-6 6h12M20 38v-9m-4 4h8" />
+      </svg>

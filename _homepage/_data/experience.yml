@@ -1,0 +1,34 @@
+- period: 2026.07 – 2026.10
+  title:
+    en: Security Algorithm Research Intern · Tencent Keen Security Lab
+    zh-Hans: 腾讯科恩实验室 · 安全算法研究实习生
+    zh-Hant: 騰訊科恩實驗室 · 安全演算法研究實習生
+    ja: Tencent Keen Security Lab · 研究インターン
+  description:
+    en: In Shanghai, I trained language models for binary reverse engineering and source code review. I worked on post-training and distributed inference with verl and vLLM.
+    zh-Hans: 在上海实习期间，我为二进制逆向工程和源码审查训练专用语言模型，并使用 verl 和 vLLM 开展模型后训练与分布式推理。
+    zh-Hant: 在上海實習期間，我為二進位逆向工程和原始碼審查訓練專用語言模型，並使用 verl 和 vLLM 進行模型後訓練與分散式推論。
+    ja: 上海でバイナリのリバースエンジニアリングとソースコードレビュー向けの言語モデルを訓練し、verl と vLLM を使った事後学習と分散推論に取り組みました。
+- period: 2022 – 2027
+  expected: true
+  title:
+    en: Computer Science · KAUST
+    zh-Hans: KAUST · 计算机科学
+    zh-Hant: KAUST · 電腦科學
+    ja: KAUST · 計算機科学
+  description:
+    en: I earned my MS in 2024 and am pursuing a PhD. I have used code property graphs to locate vulnerable functions in third-party libraries. I received the KAUST Fellowship and Dean’s List Award.
+    zh-Hans: 2024 年获得硕士学位，目前攻读博士学位。我曾用代码属性图定位第三方库中的漏洞函数，曾获 KAUST Fellowship 和院长荣誉奖。
+    zh-Hant: 2024 年取得碩士學位，目前攻讀博士學位。我曾使用程式碼屬性圖定位第三方函式庫中的漏洞函式，曾獲 KAUST Fellowship 和院長榮譽獎。
+    ja: 2024 年に修士号を取得し、博士課程では、コードプロパティグラフを使って外部ライブラリの脆弱な関数を特定する研究にも取り組んできました。KAUST Fellowship と Dean’s List Award を受賞しました。
+- period: 2018 – 2022
+  title:
+    en: University of Electronic Science and Technology of China
+    zh-Hans: 电子科技大学
+    zh-Hant: 電子科技大學
+    ja: 中国電子科技大学
+  description:
+    en: I earned dual degrees in Internet of Things Engineering and Finance. I also worked on distributed training for a billion-parameter language model as part of the ASC Student Supercomputer Challenge.
+    zh-Hans: 获得物联网工程与金融学双学位。参加 ASC 世界大学生超级计算机竞赛期间，我参与了十亿参数语言模型的分布式训练。
+    zh-Hant: 取得物聯網工程與金融學雙學位。參加 ASC 世界大學生超級電腦競賽期間，我參與了十億參數語言模型的分散式訓練。
+    ja: IoT 工学と金融学の学士号を取得しました。ASC 学生スーパーコンピュータコンテストでは、10 億パラメータの言語モデルの分散学習に取り組みました。

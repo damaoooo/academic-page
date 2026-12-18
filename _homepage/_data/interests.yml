@@ -1,0 +1,73 @@
+- id: istj
+  en:
+    tag: ISTJ
+    text: Hardcore introvert. Aspiring hermit.
+  zh-Hans:
+    tag: ISTJ
+    text: 超级大I人，梦想是隐居
+  zh-Hant:
+    tag: ISTJ
+    text: 超級大I人，夢想是隱居
+  ja:
+    tag: ISTJ
+    text: 超がつくほどの内向型。夢は隠居。
+
+- id: sichuan
+  en:
+    tag: Sichuan chef
+    title: Sichuan cooking
+    text: Studying abroad? This is survival 101.
+  zh-Hans:
+    tag: 川菜大厨
+    text: 留子必备生存技能
+  zh-Hant:
+    tag: 川菜大廚
+    text: 留子必備生存技能
+  ja:
+    tag: 四川料理
+    text: 留学生の必須サバイバルスキル。
+
+- id: camera
+  en:
+    tag: Photography
+    text: I photograph people going about their day.
+  zh-Hans:
+    tag: 摄影爱好者
+    text: 专门拍人文
+  zh-Hant:
+    tag: 攝影愛好者
+    text: 專門拍人文
+  ja:
+    tag: 写真好き
+    text: 撮るのは、街に暮らす人たちの日常。
+
+- id: sleep
+  en:
+    tag: Sleep lover
+    title: Sleeping in
+    text: I love you, blankie.
+  zh-Hans:
+    tag: 喜欢睡觉
+    text: I love you 被被
+  zh-Hant:
+    tag: 喜歡睡覺
+    text: I love you 被被
+  ja:
+    tag: 寝るのが好き
+    title: 朝寝坊
+    text: I love you、おふとん。
+
+- id: arctic
+  en:
+    tag: Arctic traveler
+    title: The Arctic
+    text: Above that mountain up north, the aurora lingers. It just keeps shining.
+  zh-Hans:
+    tag: 去过北极
+    text: 在那座北山上有极光，它不走它一直亮
+  zh-Hant:
+    tag: 去過北極
+    text: 在那座北山上有極光，它不走它一直亮
+  ja:
+    tag: 北極への旅
+    text: 北のあの山にオーロラがかかってる。どこにも行かず、ずっと光ってる。

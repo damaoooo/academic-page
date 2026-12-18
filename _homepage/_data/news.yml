@@ -1,0 +1,64 @@
+- date: "2026.10"
+  url: "#experience"
+  text:
+    en: Completed a security research internship at Tencent Keen Security Lab in Shanghai.
+    zh-Hans: 在上海腾讯科恩实验室完成安全算法研究实习。
+    zh-Hant: 在上海騰訊科恩實驗室完成安全演算法研究實習。
+    ja: 上海の Tencent Keen Security Lab で研究インターンシップを修了しました。
+- date: "2026.06"
+  url: "#codaspy"
+  text:
+    en: Our study of SBOM-based vulnerability management appeared at ACM CODASPY 2026.
+    zh-Hans: 我们关于软件物料清单（SBOM）与漏洞管理的研究发表于 ACM CODASPY 2026。
+    zh-Hant: 我們關於軟體物料清單（SBOM）與漏洞管理的研究發表於 ACM CODASPY 2026。
+    ja: ソフトウェア部品表（SBOM）に基づく脆弱性管理の研究が ACM CODASPY 2026 に掲載されました。
+- date: "2025.12"
+  url: https://blackhatmea.com/speaker/li-zhou
+  text:
+    en: Spoke at Black Hat MEA 2025 about software bills of materials and supply chain security. ↗
+    zh-Hans: 在 Black Hat MEA 2025 分享软件物料清单与供应链安全研究。↗
+    zh-Hant: 在 Black Hat MEA 2025 分享軟體物料清單與供應鏈安全研究。↗
+    ja: Black Hat MEA 2025 でソフトウェア部品表とサプライチェーンセキュリティについて講演しました。↗
+- date: "2025.12"
+  text:
+    en: Passed my PhD proposal defense.
+    zh-Hans: 通过博士开题答辩。
+    zh-Hant: 通過博士開題答辯。
+    ja: 博士論文の研究計画審査に合格しました。
+- date: "2025.06"
+  url: "#regraph"
+  text:
+    en: ReGraph appeared in ISSTA Companion 2025.
+    zh-Hans: ReGraph 发表于 ISSTA Companion 2025。
+    zh-Hant: ReGraph 發表於 ISSTA Companion 2025。
+    ja: ReGraph が ISSTA Companion 2025 に掲載されました。
+- date: "2024.05"
+  text:
+    en: Received my master’s degree from KAUST.
+    zh-Hans: 获得 KAUST 硕士学位。
+    zh-Hant: 取得 KAUST 碩士學位。
+    ja: KAUST で修士号を取得しました。
+- date: "2023.11"
+  text:
+    en: First place in the US–Canada division of the CSAW Embedded Security Challenge.
+    zh-Hans: 获 CSAW 嵌入式安全挑战赛美国及加拿大赛区第一名。
+    zh-Hant: 獲 CSAW 嵌入式安全挑戰賽美國及加拿大賽區第一名。
+    ja: CSAW Embedded Security Challenge 米国・カナダ部門で第1位。
+- date: "2022.11"
+  text:
+    en: First place in the MENA region of the CSAW Hack My Robot Challenge.
+    zh-Hans: CSAW Hack My Robot 挑战赛中东北非赛区第一名。
+    zh-Hant: CSAW Hack My Robot 挑戰賽中東北非賽區第一名。
+    ja: CSAW Hack My Robot Challenge で中東北アフリカ地域の第1位。
+- date: "2022.08"
+  text:
+    en: Joined the MS/PhD program in Computer Science at KAUST.
+    zh-Hans: 加入 KAUST 计算机科学硕博项目。
+    zh-Hant: 加入 KAUST 電腦科學碩博計畫。
+    ja: KAUST の計算機科学修士・博士課程に入学しました。
+- date: "2022.05"
+  text:
+    en: First place worldwide in the preliminary round of the ASC Student Supercomputer Challenge.
+    zh-Hans: 获 ASC 世界大学生超级计算机竞赛预赛全球第一名。
+    zh-Hant: 獲 ASC 世界大學生超級電腦競賽預賽全球第一名。
+    ja: ASC 学生スーパーコンピュータコンテストの予選で世界第1位。

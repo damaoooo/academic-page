@@ -1,0 +1,24 @@
+name: Li Zhou
+chineseName: 周立
+nickname: 大猫
+handle: damaoooo
+institution: KAUST
+email: li.zhou@kaust.edu.sa
+description: Li Zhou (周立), PhD student at KAUST SENTRY. Research in software supply chain security, binary analysis and machine learning.
+greeting:
+  en: Hello, I’m Li Zhou
+  zh-Hans: 你好，我是周立
+  zh-Hant: 你好，我是周立
+  ja: こんにちは、周立です
+bio:
+  en: I’m a PhD student in Computer Science at King Abdullah University of Science and Technology (KAUST), advised by Charalambos Konstantinou and Marc Dacier. I expect to graduate in 2027.
+  zh-Hans: 我在阿卜杜拉国王科技大学（KAUST）攻读计算机科学博士学位，导师是 Charalambos Konstantinou 和 Marc Dacier，预计于 2027 年毕业。
+  zh-Hant: 我在阿卜杜拉國王科技大學（KAUST）攻讀電腦科學博士學位，指導教授為 Charalambos Konstantinou 和 Marc Dacier，預計於 2027 年畢業。
+  ja: キング・アブドゥッラー科学技術大学（KAUST）で計算機科学の博士課程に在籍しています。指導教員は Charalambos Konstantinou 教授と Marc Dacier 教授で、2027 年修了予定です。
+research:
+  en: I study software supply chain security. My current research asks how we can quickly identify which third-party libraries are embedded in a monolithic firmware image using only the binary.
+  zh-Hans: 我研究软件供应链安全。目前我关注的问题是，拿到一份单体固件的二进制镜像后，如何快速识别其中集成了哪些第三方库？
+  zh-Hant: 我研究軟體供應鏈安全。目前我關注的問題是，拿到一份單體韌體的二進位映像檔後，如何快速辨識其中整合了哪些第三方函式庫？
+  ja: ソフトウェアのサプライチェーンセキュリティを研究しています。現在は、モノリシックなファームウェアのバイナリイメージだけから、組み込まれたサードパーティ製ライブラリをいかに迅速に特定できるかに取り組んでいます。
+day: KAUST　/　THUWAL
+night: ARABIAN DESERT

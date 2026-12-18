@@ -1,0 +1,22 @@
+<section id="about" class="page">
+  <article>
+    <h2>{{ profile.greeting | t }}</h2>
+    <p>{{ profile.bio | t }}</p>
+    <p>{{ profile.research | t }}</p>
+    <div class="contact profiles">
+      <a href="mailto:{{ profile.email | escape }}">{{ 'email' | icon }}{{ profile.email | escape }}</a>
+      {% for label in links.buttons %}
+        <a href="{{ links.directory | urlFor: label | escape }}">{{ label | icon }}{{ label | escape }}</a>
+      {% endfor %}
+    </div>
+    <div class="interests">
+      {% for item in interests %}
+        <a href="#{{ item.id | escape }}">{{ item | card: "tag" }}</a>
+      {% endfor %}
+    </div>
+  </article>
+  <figure>
+    <img src="{{ 'portrait.jpg' | asset }}" width="1417" height="1600" alt="{{ profile.name | escape }} · {{ profile.chineseName | escape }}">
+    <figcaption>{{ profile.name | escape }} · {{ profile.chineseName | escape }} <span>{{ profile.institution | escape }}</span></figcaption>
+  </figure>
+</section>

@@ -1,0 +1,14 @@
+<section id="life" class="page">
+  <article>
+    <h2>{{ ui.life | t }}</h2>
+    <div class="postcards">
+      {% for item in interests %}
+        <div class="postcard" id="{{ item.id | escape }}" tabindex="-1">
+          {{ item.id | icon }}
+          <h3>{{ item | card: "title" }}</h3>
+          <p>{{ item | card: "text" }}</p>
+        </div>
+      {% endfor %}
+    </div>
+  </article>
+</section>

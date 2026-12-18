@@ -1,0 +1,13 @@
+<svg aria-hidden="true" viewBox="0 0 160 120">
+        <ellipse cx="80" cy="64" rx="60" ry="42" class="wash" />
+        <g transform="rotate(-9 80 60)">
+          <rect class="white" x="43" y="19" width="74" height="90" rx="7" />
+          <path class="pink" d="M57 19v90H49q-6 0-6-6V25q0-6 6-6Z" />
+          <path d="M70 36h31M84 53h19M84 72h19M84 91h19" />
+          <path class="red" d="m65 52 5 5 8-11m-13 25 5 5 8-11m-13 25 5 5 8-11" />
+        </g>
+        <g transform="rotate(33 121 71)">
+          <path class="pink" d="M116 36h10v63l-5 11-5-11Z" />
+          <path d="M116 44h10m-10 54h10" />
+        </g>
+      </svg>

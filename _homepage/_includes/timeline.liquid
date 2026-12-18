@@ -1,0 +1,35 @@
+<section id="news" class="page">
+  <article>
+    <h2>{{ ui.news | t }}</h2>
+    {% for event in news %}
+      <div class="event">
+        <time>{{ event.date | escape }}</time>
+        {% if event.url %}<a href="{{ event.url | escape }}">{{ event.text | t }}</a>
+        {% else %}{{ event.text | t }}{% endif %}
+      </div>
+    {% endfor %}
+  </article>
+</section>
+<section id="experience" class="page">
+  <article>
+    <h2>{{ ui.education | t }}</h2>
+    {% for job in experience %}
+      <div class="paper">
+        <small>{{ job.period | escape }}{% if job.expected %} {{ ui.expected | t }}{% endif %}</small>
+        <h3>{{ job.title | t }}</h3>
+        <p>{{ job.description | t }}</p>
+      </div>
+    {% endfor %}
+  </article>
+</section>
+<section id="service" class="page">
+  <article>
+    <h2>{{ ui.service | t }}</h2>
+    <h3>{{ ui.teaching | t }}</h3>
+    {% for class in service.teaching %}
+      <div class="event"><time>{{ class.term | escape }}</time><span>{{ class.course | escape }}</span></div>
+    {% endfor %}
+    <h3>{{ ui.review | t }}</h3>
+    <ul>{% for venue in service.review %}<li>{{ venue | escape }}</li>{% endfor %}</ul>
+  </article>
+</section>

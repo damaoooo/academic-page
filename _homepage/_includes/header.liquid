@@ -1,0 +1,31 @@
+<header>
+  <a href="#home" class="brand">{{ 'brand' | icon }}{{ profile.handle | escape }}</a>
+  <div class="links">
+    <details class="directory">
+      <summary>{{ ui.links | t }}</summary>
+      <div class="destinations">
+        {% for link in links.directory %}
+          <a href="{{ link.url | escape }}">{{ link.label | escape }} ↗</a>
+        {% endfor %}
+        <a href="mailto:{{ profile.email | escape }}">{{ profile.email | escape }}</a>
+        <a href="font-license.html">{{ ui.fontLicense | t }}</a>
+      </div>
+    </details>
+    <details class="directory contents">
+      <summary>{{ ui.menu | t }}</summary>
+      <div class="destinations">
+        {% assign sections = "about,papers,news,experience,service,life" | split: "," %}
+        {% for id in sections %}
+          <a href="#{{ id }}">{{ ui[id] | t }}</a>
+        {% endfor %}
+      </div>
+    </details>
+  </div>
+  <nav>
+    <button lang="en" title="English">EN</button>
+    <button lang="zh-Hans" title="简体中文">简</button>
+    <button lang="zh-Hant" title="繁體中文">繁</button>
+    <button lang="ja" title="日本語">日</button>
+    <button id="theme">{{ 'theme' | icon }}</button>
+  </nav>
+</header>

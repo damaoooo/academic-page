@@ -1,0 +1,19 @@
+<section id="papers" class="page">
+  <article>
+    <h2>{{ ui.papers | t }}</h2>
+    {% for item in publications %}
+      {% assign paper = citations | paper: item.key %}
+      <div class="paper" id="{{ item.id | escape }}">
+        {{ item.id | icon }}
+        <small>{{ paper.abbr | default: paper.booktitle | escape }}　·　{{ paper.year | escape }}</small>
+        <h3><a href="https://doi.org/{{ paper.doi | escape }}">{{ paper.title | escape }} ↗</a></h3>
+        <p>{% for author in paper.authors %}{% if author == profile.name %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+        {% if item.summary %}<p>{{ item.summary | t }}</p>{% endif %}
+        <div class="contact">
+          <a href="https://doi.org/{{ paper.doi | escape }}">DOI ↗</a>
+          <a href="{{ paper.download }}" download="{{ item.id | escape }}.bib">BibTeX ↓</a>
+        </div>
+      </div>
+    {% endfor %}
+  </article>
+</section>

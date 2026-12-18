@@ -1,0 +1,17 @@
+{
+  "name": "academic-home",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node --check ../assets/profile/site.js && node --check ../assets/profile/sea.js && eleventy && node check.js",
+    "dev": "node preview.js"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "3.1.8",
+    "@retorquere/bibtex-parser": "16.0.1",
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "vite": "7.3.8"
+  }
+}
