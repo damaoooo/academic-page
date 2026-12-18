@@ -1,4 +1,5 @@
 :root {
+  --ui-font: system-ui;
   --ink: #172e47;
   --accent: #b54c3c;
   --paper: #eaf3f9;
@@ -219,7 +220,7 @@ h2:before {
   content: "02  ───";
 }
 p {
-  font: 17px/2.1 system-ui;
+  font: 17px/2.1 var(--ui-font);
   letter-spacing: 0.04em;
 }
 p:lang(en) {
@@ -423,13 +424,13 @@ figcaption {
   font: italic 22px Letters;
 }
 figcaption span {
-  font: 13px system-ui;
+  font: 13px var(--ui-font);
   letter-spacing: 0.14em;
 }
 .contact {
   flex-wrap: wrap;
   gap: 14px 26px;
-  font: 15px system-ui;
+  font: 15px var(--ui-font);
   margin-top: 22px;
 }
 .contact a,
@@ -445,7 +446,7 @@ footer a {
 .paper p,
 .event,
 li {
-  font: 16px/1.8 system-ui;
+  font: 16px/1.8 var(--ui-font);
   letter-spacing: 0;
 }
 .paper p {
@@ -453,7 +454,7 @@ li {
 }
 small,
 time {
-  font: 500 14px system-ui;
+  font: 500 14px var(--ui-font);
   letter-spacing: 0.08em;
   color: var(--accent);
 }
@@ -586,7 +587,7 @@ header .brand {
 }
 nav button,
 .links summary {
-  font: 13px/1.3 system-ui;
+  font: 13px/1.3 var(--ui-font);
   opacity: 0.8;
 }
 nav button[aria-pressed="true"] {
@@ -627,7 +628,7 @@ nav button[aria-pressed="true"] {
   border-radius: 14px;
   box-shadow: 0 14px 42px #15375a22;
   padding: 7px 16px;
-  font: 15px system-ui;
+  font: 15px var(--ui-font);
   max-height: calc(100dvh - 90px);
   overflow: auto;
 }
@@ -923,4 +924,178 @@ h1[lang="zh-Hans"] {
   .profiles a {
     min-height: 44px;
   }
+}
+
+/* Personal notes */
+.interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+.interests a {
+  font: 500 13px/1.45 var(--ui-font);
+  letter-spacing: 0.01em;
+  color: #963d50;
+  border: 1px solid #bb617642;
+  background: #ffe2e7aa;
+  border-radius: 30px;
+  padding: 6px 12px;
+  box-shadow: inset 0 1px 1px #fff9;
+  transition: 0.22s;
+}
+.night .interests a {
+  color: #ffd3c6;
+  background: #c7737133;
+  border-color: #fca99e66;
+  box-shadow: inset 0 1px 1px #fff2;
+}
+.interests a:hover,
+.interests a:focus-visible {
+  border-color: currentColor;
+  transform: translateY(-2px);
+}
+#life {
+  width: min(90%, 1140px);
+  min-height: 83svh;
+  scroll-margin-top: 45px;
+}
+#life h2:before {
+  content: "06  ───";
+}
+.postcards {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: clamp(12px, 1.45vw, 24px);
+  --rose: #ae465a;
+  --paper-card: #fffdfb;
+  --blush: #f5d5d9;
+}
+.night .postcards {
+  --rose: #ffad9f;
+  --paper-card: #222e48;
+  --blush: #894c60;
+}
+.postcard {
+  background: linear-gradient(150deg, #ffffff87, #f4f7ff5c);
+  border-radius: 23px;
+  padding: 18px 18px 25px;
+  border: 1px solid #ffffffd4;
+  box-shadow:
+    0 12px 36px #36557512,
+    inset 0 1px 0 #fff7;
+  backdrop-filter: blur(10px);
+  scroll-margin-top: 24vh;
+  transition:
+    transform 0.35s,
+    box-shadow 0.35s;
+}
+.night .postcard {
+  background: linear-gradient(150deg, #28335688, #292b4570);
+  border-color: #ffffff30;
+  box-shadow: 0 8px 30px #0002;
+}
+.postcard svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 145px;
+  stroke: var(--ink);
+  stroke-width: 1.85;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  fill: none;
+  transition: transform 0.4s;
+}
+.postcard .wash {
+  fill: var(--rose);
+  fill-opacity: 0.12;
+  stroke: none;
+}
+.postcard .white {
+  fill: var(--paper-card);
+}
+.postcard .pink {
+  fill: var(--blush);
+}
+.postcard .red {
+  stroke: var(--rose);
+}
+.postcard .hot {
+  fill: var(--rose);
+}
+.postcard h3 {
+  font-size: clamp(20px, 1.65vw, 24px);
+  margin: 16px 0 9px;
+}
+.postcard h3:not(:lang(en)) {
+  font-size: 19px;
+}
+.postcard p {
+  font: 14px/1.8 var(--ui-font);
+  letter-spacing: 0.015em;
+  margin: 0;
+}
+.postcard:is(:target, :focus-visible) {
+  outline: 1px solid var(--rose);
+  outline-offset: 3px;
+  box-shadow: 0 9px 34px #ac465f26;
+}
+.postcard:is(:target, :hover) svg {
+  transform: translateY(-4px) rotate(-4deg);
+}
+@media (max-width: 1030px) {
+  .postcards {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .postcard {
+    grid-column: span 2;
+  }
+  .postcard:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+}
+@media (max-width: 680px) {
+  .postcards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .postcard,
+  .postcard:nth-child(4) {
+    grid-column: auto;
+    padding: 12px 13px 18px;
+  }
+  .postcard:last-child {
+    grid-column: span 2;
+    display: grid;
+    grid-template-columns: 45% 1fr;
+    column-gap: 12px;
+    align-content: center;
+  }
+  .postcard:last-child svg {
+    grid-row: span 2;
+    align-self: center;
+  }
+  .postcard h3 {
+    margin-top: 8px;
+  }
+  .postcard p {
+    font-size: 13px;
+  }
+  .interests {
+    gap: 7px;
+  }
+  .interests a {
+    padding: 7px 10px;
+  }
+}
+
+/* Only system-styled Chinese text uses the Song face. Keep display fonts intact. */
+:root:lang(zh), nav button:lang(zh) {
+  --ui-font: "Coast Song", "LXGW Neo ZhiSong", system-ui;
+}
+nav button:not(:lang(zh)) {
+  --ui-font: system-ui;
+}
+:root[data-font="ipa"]:lang(zh), :root[data-font="ipa"] nav button:lang(zh) {
+  --ui-font: "Original Mincho", system-ui;
 }
